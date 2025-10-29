@@ -3,7 +3,7 @@ import Box from "@mui/material/Box";
 import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
 import Typography from "@mui/material/Typography";
-import { ChatBotOne } from "./Bots/chatBotOne/ChatBot";
+import { ChatBotOne } from "./bots/chatBotOne/ChatBot";
 import { ChatBotTwo } from "./bots/chatBotTwo/ChatBot";
 import {ChatBotThree} from "./bots/chatBotThree/ChatBot";
 import {ChatBotFour} from "./bots/chatBotFour/ChatBot";
