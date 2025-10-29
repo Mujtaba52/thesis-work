@@ -1,0 +1,119 @@
+
+/* Scoped styles for chatBotThree using parent id */
+#simple-tabpanel-3 .react-chatbot-kit-chat-container {
+	font-family: 'Poppins', sans-serif !important;
+}
+#simple-tabpanel-3 .chatbot-toggle-button {
+	background: #d1d5db !important;
+	border: 1px solid #9ca3af !important;
+	transition: transform 0.2s ease-in-out !important;
+}
+#simple-tabpanel-3 .chatbot-toggle-button:hover {
+	transform: scale(1.05) !important;
+}
+#simple-tabpanel-3 .chatbot-help-message {
+	font-family: 'Poppins', sans-serif !important;
+	font-weight: 500 !important;
+	text-align: center !important;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+#simple-tabpanel-3 .chatbot-box {
+	border: 1px solid #e5e7eb !important;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+#simple-tabpanel-3 .chatbot-header {
+	border-bottom: 1px solid #e5e7eb !important;
+	padding-bottom: 8px !important;
+}
+#simple-tabpanel-3 .chatbot-message {
+	border-radius: 8px !important;
+	padding: 10px !important;
+	margin: 5px 0 !important;
+}
+#simple-tabpanel-3 .chatbot-message.bot {
+	background-color: #e0f2fe !important;
+	color: #1e3a8a !important;
+}
+#simple-tabpanel-3 .chatbot-message.user {
+	background-color: #f3f4f6 !important;
+	color: #374151 !important;
+}
+
+.react-chatbot-kit-chat-btn-send {
+  background-color: #7f7d70;
+} 
+
+#simple-tabpanel-3 .react-chatbot-kit-chat-header {
+    background-color: #ffffff;
+}
+
+
+#simple-tabpanel-3 .react-chatbot-kit-chat-bot-message-arrow {
+  display: none;
+}
+
+#simple-tabpanel-3 .react-chatbot-kit-chat-bot-avatar-container {
+  display: none;
+}
+
+#simple-tabpanel-3 .react-chatbot-kit-user-avatar-container{
+  display: none;
+}
+
+#simple-tabpanel-3 .react-chatbot-kit-chat-bot-message {
+  margin-left:0;
+}
+#simple-tabpanel-3 .react-chatbot-kit-chat-bot-message {
+  color: #000000;
+}
+
+#simple-tabpanel-3 .react-chatbot-kit-chat-input {
+  background-color: #ffffff;
+}
+#simple-tabpanel-3 .react-chatbot-kit-chat-input {
+  color:  #000000;
+}
+#simple-tabpanel-3 .react-chatbot-kit-user-chat-message {
+  color: #000000 !important;
+}
+
+
+
+
+
+
+
+#simple-tabpanel-4 .react-chatbot-kit-chat-header {
+    background-color: #ffffff;
+}
+
+
+#simple-tabpanel-4 .react-chatbot-kit-chat-bot-message-arrow {
+  display: none;
+}
+
+#simple-tabpanel-4 .react-chatbot-kit-chat-bot-avatar-container {
+  display: none;
+}
+
+#simple-tabpanel-4 .react-chatbot-kit-user-avatar-container{
+  display: none;
+}
+
+#simple-tabpanel-4 .react-chatbot-kit-chat-bot-message {
+  margin-left:0;
+}
+#simple-tabpanel-4 .react-chatbot-kit-chat-bot-message {
+  color: #000000;
+}
+
+#simple-tabpanel-4 .react-chatbot-kit-chat-input {
+  background-color: #ffffff;
+}
+#simple-tabpanel-4 .react-chatbot-kit-chat-input {
+  color:  #000000;
+}
+
+#simple-tabpanel-4 .react-chatbot-kit-user-chat-message {
+  color: #000000 !important;
+}

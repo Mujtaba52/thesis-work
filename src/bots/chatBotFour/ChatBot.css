@@ -1,0 +1,50 @@
+
+/* Chatbot container background */
+.chatbot-container {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Chatbot toggle button */
+.chatbot-toggle-button {
+  background: #d1d5db;
+  border: 1px solid #9ca3af;
+  transition: transform 0.2s ease-in-out;
+}
+.chatbot-toggle-button:hover {
+  transform: scale(1.05);
+}
+
+/* Chatbot help message */
+.chatbot-help-message {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Chatbot box */
+.chatbot-box {
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Chatbot header */
+.chatbot-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+/* Chatbot messages */
+.chatbot-message {
+  border-radius: 8px;
+  padding: 10px;
+  margin: 5px 0;
+}
+.chatbot-message.bot {
+  background-color: #e0f2fe;
+  color: #1e3a8a;
+}
+.chatbot-message.user {
+  background-color: #f3f4f6;
+  color: #374151;
+}
