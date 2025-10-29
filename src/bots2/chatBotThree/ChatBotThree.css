@@ -1,0 +1,45 @@
+
+/* Scoped styles for chatBotThree only */
+.chatbot-three .react-chatbot-kit-chat-container {
+	font-family: 'Poppins', sans-serif !important;
+}
+
+.chatbot-three .chatbot-toggle-button {
+	background: #d1d5db !important;
+	border: 1px solid #9ca3af !important;
+	transition: transform 0.2s ease-in-out !important;
+}
+.chatbot-three .chatbot-toggle-button:hover {
+	transform: scale(1.05) !important;
+}
+
+.chatbot-three .chatbot-help-message {
+	font-family: 'Poppins', sans-serif !important;
+	font-weight: 500 !important;
+	text-align: center !important;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.chatbot-three .chatbot-box {
+	border: 1px solid #e5e7eb !important;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.chatbot-three  {
+	border-bottom: 1px solid #e5e7eb !important;
+	padding-bottom: 8px !important;
+}
+
+.chatbot-three .chatbot-message {
+	border-radius: 8px !important;
+	padding: 10px !important;
+	margin: 5px 0 !important;
+}
+.chatbot-three .chatbot-message.bot {
+	background-color: #e0f2fe !important;
+	color: #1e3a8a !important;
+}
+.chatbot-three .chatbot-message.user {
+	background-color: #f3f4f6 !important;
+	color: #374151 !important;
+}

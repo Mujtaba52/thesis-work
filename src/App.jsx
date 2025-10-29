@@ -3,8 +3,10 @@ import Box from "@mui/material/Box";
 import Tabs from "@mui/material/Tabs";
 import Tab from "@mui/material/Tab";
 import Typography from "@mui/material/Typography";
-import Divider from "@mui/material/Divider";
-
+import { ChatBotOne } from "./Bots/chatBotOne/ChatBot";
+import { ChatBotTwo } from "./bots/chatBotTwo/ChatBot";
+import {ChatBotThree} from "./bots/chatBotThree/ChatBot";
+import {ChatBotFour} from "./bots/chatBotFour/ChatBot";
 // --- A11y helpers from MUI docs ---
 function CustomTabPanel(props) {
   const { children, value, index, ...other } = props;
@@ -44,7 +46,7 @@ export default function App() {
     <Box
       sx={{
         minHeight: "100vh",
-        bgcolor: "background.default",
+        bgcolor: "#f7f7f7",
         color: "text.primary",
         p: 4,
         display: "flex",
@@ -58,44 +60,31 @@ export default function App() {
 
       <Box sx={{ borderBottom: 1, borderColor: "divider" }}>
         <Tabs value={value} onChange={handleChange} aria-label="bots tabs">
-          <Tab label="Bot 1" {...a11yProps(0)} />
-          <Tab label="Bot 2" {...a11yProps(1)} />
-          <Tab label="Bot 3" {...a11yProps(2)} />
-          <Tab label="Bot 4" {...a11yProps(3)} />
+          <Tab label="None" {...a11yProps(0)} />
+          <Tab label="Bot 1" {...a11yProps(1)} />
+          <Tab label="Bot 2" {...a11yProps(2)} />
+          <Tab label="Bot 3" {...a11yProps(3)} />
+          <Tab label="Bot 4" {...a11yProps(4)} />
         </Tabs>
       </Box>
 
       <CustomTabPanel value={value} index={0}>
-        <Typography variant="h6" sx={{ mb: 1 }}>
-          Bot 1
-        </Typography>
-        <Divider sx={{ mb: 2 }} />
-        {/* Put Bot 1 content here (e.g., a chat UI or settings) */}
-        <Typography>Welcome to Bot 1. Add your components here.</Typography>
       </CustomTabPanel>
 
       <CustomTabPanel value={value} index={1}>
-        <Typography variant="h6" sx={{ mb: 1 }}>
-          Bot 2
-        </Typography>
-        <Divider sx={{ mb: 2 }} />
-        <Typography>This is Bot 2’s panel.</Typography>
+        <ChatBotOne />
       </CustomTabPanel>
 
       <CustomTabPanel value={value} index={2}>
-        <Typography variant="h6" sx={{ mb: 1 }}>
-          Bot 3
-        </Typography>
-        <Divider sx={{ mb: 2 }} />
-        <Typography>This is Bot 3’s panel.</Typography>
+        <ChatBotTwo />
       </CustomTabPanel>
 
       <CustomTabPanel value={value} index={3}>
-        <Typography variant="h6" sx={{ mb: 1 }}>
-          Bot 4
-        </Typography>
-        <Divider sx={{ mb: 2 }} />
-        <Typography>This is Bot 4’s panel.</Typography>
+       <ChatBotThree />
+      </CustomTabPanel>
+
+      <CustomTabPanel value={value} index={4}>
+         <ChatBotFour />
       </CustomTabPanel>
     </Box>
   );
